@@ -17,8 +17,8 @@ public class SquareNumber {
         }
         System.out.print("\nTHE CUBE OF N NUMBER IS: ");
         for (int i = 0; i <= n; i++) {
-            double cb = Math.pow(i, 3);
-            System.out.print(cb + " ");
+            double cu = Math.pow(i, 3);
+            System.out.print(cu + " ");
         }
     }
 }
