@@ -16,14 +16,14 @@ public class Worker_Efficency {
         Scanner sc = new Scanner(System.in);
         System.out.println("|| WORKER EFFICIENCY CALCULATORE ||");
         System.out.println("-----------------------------------------");
-        System.out.print("ENTER THE TIME CONSUME BY WORKER TO FINISH WORK: ");
-        int tim = sc.nextInt();
+        System.out.print("ENTER TIME CONSUME BY WORKER IN HOURS: ");
+        double tim = sc.nextDouble();
 
-        if (tim == 0 && tim <= 3)
+        if (tim > 0 && tim <= 3)
             System.out.println("WORKER IS HEGHLY EFFICIENT");
-        else if (tim == 3 && tim <= 4)
+        else if (tim > 3 && tim <= 4)
             System.out.println("WORKER NEED IMPROVE SPEED");
-        else if (tim == 4 && tim <= 5)
+        else if (tim > 4 && tim <= 5)
             System.out.println("PROVIDE TRANING TO WORKER");
         else
             System.out.println("WORKER IS ORDERED TO LEAVE THE COMPANY");
