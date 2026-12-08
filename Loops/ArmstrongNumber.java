@@ -7,25 +7,30 @@ For example, 153 = ( 1 * 1 * 1 ) + ( 5 * 5* 5 ) + ( 3 * 3 * 3 )  */
 
 import java.util.Scanner;
 
-public class ArmstrongNumber {
+class ArmstrongNumber {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("|| CHECK WEATHER THE NUMBER IS AMSTRONG OR NOT ||");
+        System.out.println("|| CHECK WHETHER THE NUMBER IS ARMSTRONG OR NOT ||");
         System.out.println("-------------------------------------------------------");
-        System.out.println("ENTER THE NUMBER: ");
+        System.out.print("ENTER THE NUMBER: ");
+
         int n = sc.nextInt();
 
-        int num1 = n % 10;
-        n = n / 10;
+        int sum = 0;
 
-        int num2 = n % 10;
-        n = n / 10;
+        while (n > 0) {
 
-        int num3 = n % 10;
-        n = n / 10;
+            int rem = n % 10;
+            n = n / 10;
 
-        double sum = Math.pow(num1, 3) + Math.pow(num2, 3) + Math.pow(num3, 3);
-        System.out.println(sum);
+            sum = sum + (rem * rem * rem);
+        }
+
+        if (n == sum) {
+            System.out.println("THE NUMBER IS AN ARMSTRONG NUMBER" + sum);
+        } else {
+            System.out.println("THE NUMBER IS NOT AN ARMSTRONG NUMBER" + sum);
+        }
     }
 }

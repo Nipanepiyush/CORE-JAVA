@@ -1,21 +1,36 @@
-/* Print the squares of numbers from 1 to N. */
+/* Write a program to check the Armstrong numbers.
+If sum of cubes of each digit of the number is
+equal to the number itself, then the number is called an
+Armstrong number.
+
+For example, 153 = ( 1 * 1 * 1 ) + ( 5 * 5* 5 ) + ( 3 * 3 * 3 )  */
 
 import java.util.Scanner;
 
-public class SquareNumber {
+public class ArmstrongNumber {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.println("|| PRINT THE SQUARE OF THE NUMBERS ||");
-        System.out.println("-----------------------------------------");
-        System.out.println("ENTER THE N NUMBER: ");
+
+        System.out.println("|| CHECK WHETHER THE NUMBER IS ARMSTRONG OR NOT ||");
+        System.out.println("-------------------------------------------------------");
+        System.out.print("ENTER THE NUMBER: ");
+
         int n = sc.nextInt();
 
-        System.out.println("THE SQUARE OF N NUMBER IS: ");
-        for (int i = 0; i <= n; i++) {
-            int sq = Math.pow(i, 2);
-            System.out.println(sq);
+        int sum = 0;
 
+        while (n > 0) {
+
+            int rem = n % 10;
+            n = n / 10;
+
+            sum = sum + (rem * rem * rem);
         }
 
+        if (n == sum) {
+            System.out.println("THE NUMBER IS AN ARMSTRONG NUMBER");
+        } else {
+            System.out.println("THE NUMBER IS NOT AN ARMSTRONG NUMBER");
+        }
     }
 }
