@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class PrintNumbers {
    public static void main(String[] args) {
       Scanner sc = new Scanner(System.in);
-      System.out.println("|| PRINt THE NUMBERS ||");
+      System.out.println("|| PRINT THE NUMBERS ||");
       System.out.println("----------------------------");
       System.out.print("ENTER THE STARTING NUMBER: ");
       int start = sc.nextInt();
@@ -13,6 +13,7 @@ public class PrintNumbers {
       int end = sc.nextInt();
 
       for (int i = start; i <= end; i++)
-         System.out.print(i + " ");
+         System.out.println(i);
+
    }
 }
