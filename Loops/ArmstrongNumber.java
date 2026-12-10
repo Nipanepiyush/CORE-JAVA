@@ -10,6 +10,8 @@ import java.util.Scanner;
 class ArmstrongNumber {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+        char ch = ' ';
+        do{
 
         System.out.println("|| CHECK WHETHER THE NUMBER IS ARMSTRONG OR NOT ||");
         System.out.println("-------------------------------------------------------");
@@ -28,9 +30,14 @@ class ArmstrongNumber {
         }
 
         if (n == sum) {
-            System.out.println("THE NUMBER IS AN ARMSTRONG NUMBER" + sum);
+            System.out.println("THE NUMBER IS AN ARMSTRONG NUMBER " + sum);
         } else {
-            System.out.println("THE NUMBER IS NOT AN ARMSTRONG NUMBER" + sum);
+            System.out.println("THE NUMBER IS NOT AN ARMSTRONG NUMBER " + sum);
         }
+        System.out.println("DID YOU WANT TO CONTINUE (Y/N)");
+        ch = sc.next().charAt(0);
+    }
+    while (ch== 'y' || ch == 'Y');
+    System.out.println("BYY");
     }
 }
