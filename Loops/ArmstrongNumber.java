@@ -39,5 +39,5 @@ class ArmstrongNumber {
     }
     while (ch== 'y' || ch == 'Y');
     System.out.println("BYY");
-    }
+    }  
 }

@@ -12,17 +12,19 @@ Continue operations until the user exits. */
 
 import java.util.Scanner;
 
-public class BankApp {
+class BankApp {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+
+        double Balance = 1050430.00;
+        int Pin = 567425;
         char ch = ' ';
+
         do {
 
             System.out.println("\n\t\t!!! RBI BANK SYSTEM !!!");
             System.out.print("ENTER (START / STOP) TO OPERATE THE BANK SYSTEM: ");
             String Operation = sc.next();
-            double Balance = 1050430.00;
-            int Pin = 567425;
 
             if ("start".equalsIgnoreCase(Operation)) {
                 System.out
@@ -72,12 +74,12 @@ public class BankApp {
                                     int Withdrawal_Limit = 20000;
                                     double Withdrawal_Balance = Balance - Withdrawal;
 
-                                    if (Withdrawal > 20000) {
+                                    if (Withdrawal <= Withdrawal_Limit) {
                                         System.out.println("TOTAL BALANCE IS: " + Withdrawal_Balance);
                                         System.out.println("\n\t\t|| THANKYOU FOR VISITING ||");
                                     } else
                                         System.out.println("\nTransaction failed: ₹" + Withdrawal
-                                                + "exceeds your daily limit of ₹" + Withdrawal_Limit);
+                                                + " exceeds your daily limit of ₹" + Withdrawal_Limit);
                                     break;
 
                                 default: {
@@ -87,14 +89,14 @@ public class BankApp {
                         }
                         break;
                     case 3:
-                        long Acc_No1 = 7559280605L, Acc_No2 = 8600159803L, Acc_no3 = 8767152122L;
+                        long Acc_No = 7559280605L;
                         int Transfer_Limit = 20000;
 
                         System.out.println("\n\t\t || TRANSFER MONEY ||");
                         System.out.print("\nENTER ACCOUNT NUMBER: ");
                         long Acc_Number = sc.nextLong();
 
-                        if (Acc_Number == Acc_No1 || Acc_Number == Acc_No2 || Acc_Number == Acc_no3) {
+                        if (Acc_Number == Acc_No) {
                             System.out.print("ENTER AMOUNT TO TRANSFER: ");
                             int Transfer_Amount = sc.nextInt();
                             double Transfer_Charges = (0.25 / 100);
