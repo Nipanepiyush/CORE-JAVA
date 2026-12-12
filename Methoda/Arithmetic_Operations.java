@@ -27,6 +27,16 @@ public class Arithmetic_Operations {
         return mod;
     }
 
+    public static double Square(int a) {
+        double square = Math.pow(a, 2);
+        return square;
+    }
+
+    public static double Cube(int a) {
+        double cube = Math.pow(a, 3);
+        return cube;
+    }
+
     public static void main(String[] args) {
         System.out.println("|| ARITHMETIC OPERATIOONS ||");
 
@@ -35,12 +45,16 @@ public class Arithmetic_Operations {
                 res3 = Multiplication(15, 24),
                 res5 = Modolous(3, 5);
 
-        double res4 = Division(61, 2);
+        double res4 = Division(61, 2),
+                res6 = Cube(5),
+                res7 = Square(9);
         System.out.println();
         System.out.println("ADDITION IS: " + res1);
         System.out.println("SUBTRACTION IS: " + res2);
         System.out.println("MULTIPLICATION IS: " + res3);
         System.out.println("DIVISION IS: " + res4);
         System.out.println("MODOLOUS IS: " + res5);
+        System.out.println("CUBE IS: " + res6);
+        System.out.println("SQUARE IS: " + res7);
     }
 }
