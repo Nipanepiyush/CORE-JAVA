@@ -65,6 +65,26 @@ public class smart_vending_machine {
                                 System.out.println("RETRY PAYMET");
                                 System.out.println();
 
+                                if (amt1 <= 0) {
+                                    System.out.println();
+                                    System.out.println("INVALID PAYMENT IS NEGATIVE OR ZERO!");
+                                    System.out.println("RETRY PAYMET");
+                                    System.out.println();
+                                }
+
+                                while (amt1 < (crd1 * prc1)) {
+                                    System.out.println("REMAINING PAYMENT IS: " + ((crd1 * prc1) - amt1 + "RS"));
+                                    System.out.print("ENTER REMAINING PAYMENT: ");
+                                    int rem1 = sc.nextInt();
+                                    System.out.println("\n\t\t||  THANKYOU FOR PURCHASING||");
+
+                                    while (rem1 <= 0) {
+                                        System.out.print("INVALID PAYMENT ENTER A VALID AMOUNT: ");
+                                        rem1 = sc.nextInt();
+                                    }
+                                    amt1 += rem1;
+                                }
+
                             } else if (amt1 > (prc1 * crd1)) {
                                 System.out.println();
                                 System.out.println("SUCCESSFULLY WITHDRAW THE PRODUCT");
@@ -103,6 +123,27 @@ public class smart_vending_machine {
                                 System.out.println("TAKE BACK YOUR PAYMENT");
                                 System.out.println();
                                 System.out.println("\t\t|| THANKYOU FOR USING VENDING MACHINE ||");
+
+                                if (amt2 <= 0) {
+                                    System.out.println();
+                                    System.out.println("INVALID PAYMENT IS NEGATIVE OR ZERO!");
+                                    System.out.println("RETRY PAYMET");
+                                    System.out.println();
+                                }
+
+                                while (amt2 < (crd2 * prc2)) {
+                                    System.out.println("REMAINING PAYMENT IS: " + ((crd2 * prc2) - amt2 + "RS"));
+                                    System.out.print("ENTER REMAINING PAYMENT: ");
+                                    int rem2 = sc.nextInt();
+                                    System.out.println("\n\t\t||  THANKYOU FOR PURCHASING||");
+
+                                    while (rem2 <= 0) {
+                                        System.out.print("INVALID PAYMENT ENTER A VALID AMOUNT: ");
+                                        rem2 = sc.nextInt();
+                                    }
+                                    amt2 += rem2;
+                                }
+
                             } else if (amt2 > (prc2 * crd2)) {
                                 System.out.println();
                                 System.out.println("SUCCESSFULLY WITHDRAW THE PRODUCT");
@@ -141,6 +182,27 @@ public class smart_vending_machine {
                                 System.out.println("TAKE BACK YOUR PAYMENT");
                                 System.out.println();
                                 System.out.println("\t\t|| THANKYOU FOR USING VENDING MACHINE ||");
+
+                                if (amt3 <= 0) {
+                                    System.out.println();
+                                    System.out.println("INVALID PAYMENT IS NEGATIVE OR ZERO!");
+                                    System.out.println("RETRY PAYMET");
+                                    System.out.println();
+                                }
+
+                                while (amt3 < (crd3 * prc3)) {
+                                    System.out.println("REMAINING PAYMENT IS: " + ((crd3 * prc3) - amt3 + "RS"));
+                                    System.out.print("ENTER REMAINING PAYMENT: ");
+                                    int rem3 = sc.nextInt();
+                                    System.out.println("\n\t\t||  THANKYOU FOR PURCHASING||");
+
+                                    while (rem3 <= 0) {
+                                        System.out.print("INVALID PAYMENT ENTER A VALID AMOUNT: ");
+                                        rem3 = sc.nextInt();
+                                    }
+                                    amt3 += rem3;
+                                }
+
                             } else if (amt3 > (prc3 * crd3)) {
                                 System.out.println();
                                 System.out.println("SUCCESSFULLY WITHDRAW THE PRODUCT");
@@ -179,6 +241,27 @@ public class smart_vending_machine {
                                 System.out.println("TAKE BACK YOUR PAYMENT");
                                 System.out.println();
                                 System.out.println("\t\t|| THANKYOU FOR USING VENDING MACHINE ||");
+
+                                if (amt4 <= 0) {
+                                    System.out.println();
+                                    System.out.println("INVALID PAYMENT IS NEGATIVE OR ZERO!");
+                                    System.out.println("RETRY PAYMET");
+                                    System.out.println();
+                                }
+
+                                while (amt4 < (crd4 * prc4)) {
+                                    System.out.println("REMAINING PAYMENT IS: " + ((crd4 * prc4) - amt4 + "RS"));
+                                    System.out.print("ENTER REMAINING PAYMENT: ");
+                                    int rem4 = sc.nextInt();
+                                    System.out.println("\n\t\t||  THANKYOU FOR PURCHASING||");
+
+                                    while (rem4 <= 0) {
+                                        System.out.print("INVALID PAYMENT ENTER A VALID AMOUNT: ");
+                                        rem4 = sc.nextInt();
+                                    }
+                                    amt4 += rem4;
+                                }
+
                             } else if (amt4 > (prc4 * crd4)) {
                                 System.out.println();
                                 System.out.println("SUCCESSFULLY WITHDRAW THE PRODUCT");
@@ -217,6 +300,27 @@ public class smart_vending_machine {
                                 System.out.println("TAKE BACK YOUR PAYMENT");
                                 System.out.println();
                                 System.out.println("\t\t|| THANKYOU FOR USING VENDING MACHINE ||");
+
+                                if (amt5 <= 0) {
+                                    System.out.println();
+                                    System.out.println("INVALID PAYMENT IS NEGATIVE OR ZERO!");
+                                    System.out.println("RETRY PAYMET");
+                                    System.out.println();
+                                }
+
+                                while (amt5 < (crd5 * prc5)) {
+                                    System.out.println("REMAINING PAYMENT IS: " + ((crd5 * prc5) - amt5 + "RS"));
+                                    System.out.print("ENTER REMAINING PAYMENT: ");
+                                    int rem5 = sc.nextInt();
+                                    System.out.println("\n\t\t||  THANKYOU FOR PURCHASING||");
+
+                                    while (rem5 <= 0) {
+                                        System.out.print("INVALID PAYMENT ENTER A VALID AMOUNT: ");
+                                        rem5 = sc.nextInt();
+                                    }
+                                    amt5 += rem5;
+                                }
+
                             } else if (amt5 > (prc5 * crd5)) {
                                 System.out.println();
                                 System.out.println("SUCCESSFULLY WITHDRAW THE PRODUCT");
@@ -247,7 +351,7 @@ public class smart_vending_machine {
                 System.out.println("SEE YOU SOON HERE");
                 System.out.println("|| THANKYOU ||");
             }
-            System.out.print("DO YOU WANT TO CONTINUE PURCHASING (Y / N): ");
+            System.out.print("\nDO YOU WANT TO CONTINUE PURCHASING (Y / N): ");
             String s1 = sc.next();
         }
 
