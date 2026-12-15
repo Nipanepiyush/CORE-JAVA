@@ -1,28 +1,35 @@
-/* Create a method checkEligibility(int age) that checks whether a person is eligible to vote. */
+/* Create a method calculateBill(int units) using these conditions:
+
+- First 100 units: ₹2/unit
+- Next 100 units: ₹3/unit
+- Above 200 units: ₹5/unit.  */
 
 import java.util.Scanner;
 
-public class CheckEligibility {
+public class ElectricityBillCalculator {
 
-    public int isEligible(int a) {
-        if (a >= 18) {
-            System.out.println("HE IS ELIGIBLE FOR VOTE");
+    public void calculateBill(int unit) {
+        if (unit <= 100) {
+            System.out.println("CONSUMPTION PER UNIT IS 2RS");
+            System.out.println("ELECTRIC BILL IS: " + (unit * 2));
+        } else if (unit > 100 && unit <= 200) {
+            System.out.println("CONSUMPTION PER UNIT IS 3RS");
+            System.out.println("ELECTRIC BILL IS: " + (unit * 3));
         } else {
-            System.out.println("HE IS NOT ELIGIBLE FOR VOTE");
+            System.out.println("CONSUMPTION PER UNIT IS 5RS");
+            System.out.println("ELECTRIC BILL IS: " + (unit * 5));
         }
-        return a;
     }
+}
 
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
 
-        CheckEligibility E1 = new CheckEligibility();
+    ElectricityBillCalculator E1 = new ElectricityBillCalculator();
 
-        System.out.println("|| VOTE ELIGIBILITY CALCULATOR ||");
-        System.out.print("ENTER YOUR AGE: ");
-        int a = sc.nextInt();
+    System.out.println("|| ELECTRIC BILL CALCULATOR ||");
+    System.out.print("\nENTER THE UNIT CONSUMPTION: ");
+    int unit = sc.nextInt();
 
-        E1.isEligible(a);
-
-    }
+    E1.calculateBill(unit);
 }
