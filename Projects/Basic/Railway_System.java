@@ -15,7 +15,7 @@ import java.util.Scanner;
 class Railway_System {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        // String Dest1 = Mumbai, Dest2 = Bangalore, Dest3 = Delhi, Dest4 = Dehradun;
+        String Dest1 = Mumbai, Dest2 = Bangalore, Dest3 = Delhi, Dest4 = Dehradun;
         char ch = ' ';
         do {
             System.out.println("\n\t\t!!! WELCOME TO RAILWAY RESERVATION SYSTEM !!!");
