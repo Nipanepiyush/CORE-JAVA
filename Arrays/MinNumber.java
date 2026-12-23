@@ -11,6 +11,6 @@ public class MinNumber {
             if (min > A[i])
                 min = A[i];
         }
-        System.out.println("THE MAXIMUM NUMBER IN THE ARRAY IS: " + min);
+        System.out.println("THE MINIMUM NUMBER IN THE ARRAY IS: " + min);
     }
 }
