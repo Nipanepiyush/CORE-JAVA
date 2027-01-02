@@ -1,7 +1,7 @@
 
 import java.util.Arrays;
 
-public class rev {
+public class Rev {
     public static void main(String[] args) {
         int arr[] = { 10, 20, 40, 90 };
 
